@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import com.business.entities.Product;
 import com.business.loginCredentials.AdminLogin;
 import com.business.services.ProductServices;
+import org.springframework.web.bind.annotation.RestController;
 
 @Controller
 public class HomeController 

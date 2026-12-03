@@ -50,8 +50,18 @@
 					<small style="color: red;" th:text="${error2}"></small><br />
 					<button type="submit" class="loginButton">Log in</button><br>
 
-					<p>I don't have account ? <a href="register.html" style="color: green;">Register Here</a></p>
+
+					<p>I don't have account ?
+						<a th:href="@{/register}">Register Here</a>
+					</p>
 				</form>
+				<hr>
+
+				<a th:href="@{/oauth2/authorization/google}">
+					<button type="button">
+						Continue with Google
+					</button>
+				</a>
 			</div>
 		</div>
 	</div>

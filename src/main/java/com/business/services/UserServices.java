@@ -12,15 +12,11 @@ import com.business.repositories.UserRepository;
 @Component
 public class UserServices 
 {
+
 	@Autowired
 	private UserRepository userRepository;
 		
-	//Get All Users
-	public List<User> getAllUser()
-	{
-		List<User> users = (List<User>) this.userRepository.findAll();
-		return users;
-	}
+
 	
 	//Get Single User
 	public User getUser(int id)
@@ -68,7 +64,11 @@ public class UserServices
 		}
 		return false;
 	}
-	
-	
+	//Get all Users
+	public List<User> getAllUser() {
+		List<User> users = (List<User>) this.userRepository.findAll();
+		return users;
+
+	}
 
 }
